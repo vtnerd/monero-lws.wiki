@@ -1,6 +1,6 @@
 ## Docker
 ### `monero-lws`
-Official Docker images are hosted at `vtnerd/monero-lws` and `ghcr.io/vtnerd/monero-lws`. The latter has better download availability, so use where possible. The "latest" tag always refers to the most recent stable build ready for mass-deployment; use a specific version tag if you want to stick to a version until it is no longer supported. If no tag is specified, Docker defaults to "latest".
+Official Docker images are hosted at `vtnerd/monero-lws` and `ghcr.io/vtnerd/monero-lws`. The latter has better download availability, so use where possible. All images with the `monero-lws` name contain the binaries for `monero-lws-daemon` and `monero-lws-admin`. The "latest" tag always refers to the most recent stable build ready for mass-deployment; use a specific version tag if you want to stick to a version until it is no longer supported. If no tag is specified, Docker defaults to "latest".
 
 ## Releases
 ### 0.3 ("latest" tag)
