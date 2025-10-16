@@ -1,4 +1,3 @@
-# LWS Supported Releases
 ## 0.3 (Docker "latest" tag")
   * Supported while 0.4 rolls out
 ## 0.4 (Docker "0.4" tag)
