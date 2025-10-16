@@ -1,5 +1,5 @@
 ## Docker
-(WIP) Images are hosted at `docker.io/vtnerd` and `ghcr.io/vtnerd`. The latter has better download availability, so use where possible. The "latest" tag always refers to the most recent stable build ready for mass-deployment; use a specific version tag if you want to stick to a version until it is no longer supported. The "beta" tag is a rolling release, where users get early access to feature but higher probability of bugs. If no tag is specified, Docker defaults to "latest".
+(WIP) Images are hosted at `docker.io/vtnerd` and `ghcr.io/vtnerd`. The latter has better download availability, so use where possible. The "latest" tag always refers to the most recent stable build ready for mass-deployment; use a specific version tag if you want to stick to a version until it is no longer supported. The "beta" tag is a rolling release, where users get early access to features but higher probability of bugs. If no tag is specified, Docker defaults to "latest".
 
 ### `monero-lws`
 Images with this name contain static binaries for `monero-lws-daemon` and `monero-lws-admin`. Official download paths are `docker pull vtnerd/monero-lws` and `docker pull ghcr.io/vtnerd/monero-lws`.
